@@ -35,8 +35,8 @@ body{
 .submain1{
     display: block;
     font-weight: 700;
-    letter-spacing: 17px;
-    font-size: 30px;
+    letter-spacing: 35px;
+    font-size: 60px;
     animation-name: submain1Right;
     animation-duration: 5s;
     animation-delay: 0s;
@@ -47,8 +47,8 @@ body{
     display: inline-block;
     white-space: nowrap;
     font-weight: 700;
-    letter-spacing: 20px;
-    font-size: 50px;
+    letter-spacing: 17.4px;
+    font-size: 20px;
     animation-name:submain1Left;
     animation-duration: 4s;
     animation-delay: 0s;
@@ -92,6 +92,59 @@ body{
     }
 }
 
+.btn:link,
+.btn:visited{
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 15px 40px;
+    display: inline-block;
+    border-radius: 100px;
+    transform: all 2s;
+    position: relative;
+}
+.btnWite{
+    background-color: #fff;
+    color: 777;
+}
+.btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .2);
+}
+.btn:active{
+    transform: translateY(-1px);
+}
+.btn::after{
+    content: "";
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+    border-radius: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: all 4s;
+}
+.btnWite::after{
+    background-color: #fff;
+}
+.btn:hover::after{
+    transform: scale(1.5);
+    opacity: 0;
+}
+@keyframes butt{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+.btnAnima{
+    animation: butt 0.55 ease-out 1s 8 backwards;
+}
 
 
 
